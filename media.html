@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ИНТОИС | Рендеры и электрические схемы</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f1f4f6;color:#172d40;font:16px/1.45 system-ui,Arial,sans-serif}
+main{width:min(1120px,93%);margin:0 auto 30px}
+header,.tools,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header{margin-bottom:26px;padding:22px 0;border-bottom:1px solid #d5dce3}
+header a{color:#b10b16;font-size:26px;font-style:italic;letter-spacing:-.04em;font-weight:900;text-decoration:none}
+header span,footer{font-size:13px;color:#516778}
+h1{font-size:clamp(24px,4vw,36px);line-height:1.15;letter-spacing:-.035em;margin:0 0 22px}
+.tools{margin-bottom:20px;align-items:flex-end}
+label{display:grid;font-size:13px;color:#41576b;gap:6px;min-width:0}
+label:first-child{flex:1 1 270px}label:last-child{flex:2 1 350px}
+input,select,button{box-sizing:border-box;min-width:0;max-width:100%;font:inherit;font-size:15px;color:#182a3d;border:1px solid #b9c7d2;border-radius:8px;background:#fff;padding:11px 13px;line-height:1.4;min-height:46px}
+input:focus,select:focus,button:focus-visible{outline:2px solid #2077bc;outline-offset:2px}
+button{color:white;background:#9f101b;border:0;font-weight:620;cursor:pointer;min-height:36px;font-size:14px}
+button:hover{background:#80101b}a{color:inherit;text-underline-offset:3px}
+section{margin-top:22px;padding:20px 24px;border-radius:15px;background:#192f43;color:#fff}
+pre{margin:15px 0 0;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.65;color:#dfeffa;font-size:14px}
+section small{display:block;color:#cedbe4;margin-top:12px}
+[hidden]{display:none!important}
+footer{padding:18px 0}
+#none{padding:24px;background:#fff;border-radius:10px}
+@media print{header,h1,.tools,section,footer{display:none}body{background:#fff}main{width:100%}}
+</style>
+<script src="./intois-boiler.js"></script>
+</head>
+<body>
+<main>
+<header><a href="https://intois.ru/" target="_blank" rel="noopener">INTOIS</a><span>95 моделей &nbsp; / &nbsp; 21 декабря 2026 &nbsp; / &nbsp; v0.3.0</span></header>
+<h1>Электрические схемы и рендеры</h1>
+<div class="tools">
+<label>Поиск по артикулу или серии<input id="search" type="search" placeholder="Например, CF24MK" autocomplete="off"></label>
+<label>Модель и мощность<select id="choose"></select></label>
+</div>
+<noscript>Для просмотра включите JavaScript или откройте папки renders и wiring.</noscript>
+<p id="none" role="status" hidden>Такой модели в каталоге нет. Проверьте артикул и мощность.</p>
+<intois-boiler id="boiler" sku="CF24MK"></intois-boiler>
+<section id="embed">
+  <div class="row"><strong>Встроить в проект</strong><button type="button" id="copy">Скопировать HTML</button></div>
+  <pre id="snippet"></pre>
+  <small>Разместите файл intois-boiler.js и папки renders и wiring рядом с вашей страницей. Скрипт подключается один раз.</small>
+</section>
+<footer><span><a href="./media.json">Каталог JSON</a> &nbsp; · &nbsp; <a href="./MEDIA-TERMS.md">Условия использования</a></span><a href="https://github.com/intois-russia/electric-boilers">Исходные материалы ИНТОИС ↗</a></footer>
+</main>
+<script>
+const $ = id => document.getElementById(id)
+const catalog = customElements.get('intois-boiler').catalog
+const query = $('search')
+const select = $('choose')
+const copy = $('copy')
+const target = () => location.hash.slice(1).toUpperCase() || 'CF24MK'
+const normalize = text => text.toLowerCase().replace(/интоис/g,'intois').replace(/комфорт/g,'comfort').replace(/оптима/g,'optima').replace(/ван/g,'one').replace(/мк/g,'mk').replace(/\./g,',').trim().split(/\s+/)
+function show(sku) {
+  const valid = catalog.some(model => model.sku === sku)
+  select.value = valid ? sku : ''
+  $('none').hidden = valid
+  $('embed').hidden = !valid
+  $('boiler').hidden = !valid
+  if (!valid) return
+  $('boiler').setAttribute('sku', sku)
+  $('snippet').textContent = '<script src="./intois-boiler.js"><' + '/script>\n<intois-boiler sku="' + sku + '"></intois-boiler>'
+  copy.textContent = 'Скопировать HTML'
+}
+function filter(preferred) {
+  const terms = normalize(query.value)
+  const list = catalog.filter(x => {
+    const hay = normalize(x.sku+' '+x.label+' '+x.group).join(' ')
+    return terms.every(t => hay.includes(t))
+  })
+  select.replaceChildren(...list.map(x => new Option(x.sku + '   /   ' + x.label, x.sku)))
+  const exact = list.find(x => x.sku === query.value.trim().toUpperCase())
+  const value = preferred || exact?.sku || list[0]?.sku
+  show(value)
+}
+filter(target())
+query.addEventListener('input', () => filter())
+select.addEventListener('change', () => {
+  show(select.value)
+  try { history.replaceState(null, '', '#' + select.value) } catch {}
+})
+window.addEventListener('hashchange', () => { query.value = ''; filter(target()) })
+copy.addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText($('snippet').textContent)
+    copy.textContent = 'Скопировано'
+  } catch {
+    const range = document.createRange()
+    range.selectNodeContents($('snippet'))
+    const selection = window.getSelection()
+    selection.removeAllRanges()
+    selection.addRange(range)
+    copy.textContent = 'Нажмите Ctrl+C'
+  }
+})
+</script>
+</body>
+</html>

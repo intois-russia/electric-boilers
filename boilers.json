@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "as_of": "2026-12-21",
   "status": "preliminary",
   "brand": "Intois",
@@ -10,7 +10,8 @@
     "power": "https://intois.ru/kalkulyator-dlya-rascheta-elektrokotla-dlya-doma/",
     "manuals": "https://intois.ru/support-intois/",
     "diagrams": "https://intois.ru/skhemy-elektrokotlov/",
-    "retail": "ИНТОИС, розничный прайс за 2026 г., срез от 21.12.2026"
+    "retail": "ИНТОИС, розничный прайс за 2026 г., срез от 21.12.2026",
+    "mk_supplement": "https://github.com/intois-russia/electric-boilers/blob/v0.3.0/wiring/intois-mk-21-24.pdf"
   },
   "models": [
     {
@@ -37,7 +38,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 24900
+      "rrp_rub": 24900,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/one-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/N03.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 1
     },
     {
       "sku": "N04",
@@ -63,7 +68,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 25300
+      "rrp_rub": 25300,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/one-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/N04.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 2
     },
     {
       "sku": "N05",
@@ -89,7 +98,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 25900
+      "rrp_rub": 25900,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/one-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/N05.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 3
     },
     {
       "sku": "N06",
@@ -115,7 +128,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 26800
+      "rrp_rub": 26800,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/one-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/N06.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 4
     },
     {
       "sku": "N07",
@@ -141,7 +158,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 27400
+      "rrp_rub": 27400,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/one-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/N07.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 5
     },
     {
       "sku": "N09",
@@ -167,7 +188,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 29300
+      "rrp_rub": 29300,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/one-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/N09.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 6
     },
     {
       "sku": "N12",
@@ -193,7 +218,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 31200
+      "rrp_rub": 31200,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/one-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/N12.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 7
     },
     {
       "sku": "N15",
@@ -219,7 +248,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 37300
+      "rrp_rub": 37300,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/one-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/N15.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 8
     },
     {
       "sku": "N18",
@@ -245,7 +278,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 40200
+      "rrp_rub": 40200,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/one-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/N18.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 9
     },
     {
       "sku": "N21",
@@ -271,7 +308,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 53200
+      "rrp_rub": 53200,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/one-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/N21.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 10
     },
     {
       "sku": "N24",
@@ -297,7 +338,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 56900
+      "rrp_rub": 56900,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/one-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/N24.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 11
     },
     {
       "sku": "N27",
@@ -323,7 +368,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 59700
+      "rrp_rub": 59700,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/one-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/N27.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 12
     },
     {
       "sku": "N36",
@@ -349,7 +398,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 70400
+      "rrp_rub": 70400,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/one-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/N36.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 13
     },
     {
       "sku": "N45",
@@ -375,7 +428,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 83900
+      "rrp_rub": 83900,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/one-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/N45.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 14
     },
     {
       "sku": "N54",
@@ -401,7 +458,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 90500
+      "rrp_rub": 90500,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/one-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/N54.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 15
     },
     {
       "sku": "N68",
@@ -427,7 +488,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 96900
+      "rrp_rub": 96900,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/one-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/N68.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 16
     },
     {
       "sku": "CF03",
@@ -453,7 +518,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 37500
+      "rrp_rub": 37500,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/comfort-front.png",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/CF03.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 17
     },
     {
       "sku": "CF04",
@@ -479,7 +548,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 38800
+      "rrp_rub": 38800,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/comfort-front.png",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/CF04.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 18
     },
     {
       "sku": "CF05",
@@ -505,7 +578,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 40900
+      "rrp_rub": 40900,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/comfort-front.png",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/CF05.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 19
     },
     {
       "sku": "CF06",
@@ -531,7 +608,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 42600
+      "rrp_rub": 42600,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/comfort-front.png",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/CF06.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 20
     },
     {
       "sku": "CF07",
@@ -557,7 +638,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 42800
+      "rrp_rub": 42800,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/comfort-front.png",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/CF07.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 21
     },
     {
       "sku": "CF09",
@@ -583,7 +668,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 43200
+      "rrp_rub": 43200,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/comfort-front.png",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/CF09.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 22
     },
     {
       "sku": "CF12",
@@ -609,7 +698,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 46800
+      "rrp_rub": 46800,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/comfort-front.png",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/CF12.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 23
     },
     {
       "sku": "CF15",
@@ -635,7 +728,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 48900
+      "rrp_rub": 48900,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/comfort-front.png",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/CF15.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 24
     },
     {
       "sku": "CF18",
@@ -661,7 +758,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 49900
+      "rrp_rub": 49900,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/comfort-front.png",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/CF18.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 25
     },
     {
       "sku": "CF21",
@@ -687,7 +788,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 61900
+      "rrp_rub": 61900,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/comfort-front.png",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/CF21.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 26
     },
     {
       "sku": "CF24",
@@ -713,7 +818,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 66400
+      "rrp_rub": 66400,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/comfort-front.png",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/CF24.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 27
     },
     {
       "sku": "CF27",
@@ -739,7 +848,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 69600
+      "rrp_rub": 69600,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/comfort-front.png",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/CF27.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 28
     },
     {
       "sku": "CF36",
@@ -765,7 +878,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 80800
+      "rrp_rub": 80800,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/comfort-front.png",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/CF36.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 29
     },
     {
       "sku": "CF45",
@@ -791,7 +908,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 90900
+      "rrp_rub": 90900,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/comfort-front.png",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/CF45.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 30
     },
     {
       "sku": "CF54",
@@ -817,7 +938,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 99200
+      "rrp_rub": 99200,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/comfort-front.png",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/CF54.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 31
     },
     {
       "sku": "CF68",
@@ -843,7 +968,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 108200
+      "rrp_rub": 108200,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/comfort-front.png",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/CF68.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 32
     },
     {
       "sku": "PM03",
@@ -869,7 +998,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 43800
+      "rrp_rub": 43800,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/optima-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/PM03.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 33
     },
     {
       "sku": "PM04",
@@ -895,7 +1028,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 45200
+      "rrp_rub": 45200,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/optima-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/PM04.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 34
     },
     {
       "sku": "PM05",
@@ -921,7 +1058,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 47300
+      "rrp_rub": 47300,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/optima-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/PM05.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 35
     },
     {
       "sku": "PM06",
@@ -947,7 +1088,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 48500
+      "rrp_rub": 48500,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/optima-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/PM06.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 36
     },
     {
       "sku": "PM07",
@@ -973,7 +1118,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 48900
+      "rrp_rub": 48900,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/optima-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/PM07.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 37
     },
     {
       "sku": "PM09",
@@ -999,7 +1148,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 49600
+      "rrp_rub": 49600,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/optima-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/PM09.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 38
     },
     {
       "sku": "PM12",
@@ -1025,7 +1178,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 53200
+      "rrp_rub": 53200,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/optima-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/PM12.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 39
     },
     {
       "sku": "PM15",
@@ -1051,7 +1208,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 55500
+      "rrp_rub": 55500,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/optima-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/PM15.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 40
     },
     {
       "sku": "PM18",
@@ -1077,7 +1238,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 55700
+      "rrp_rub": 55700,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/optima-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/PM18.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 41
     },
     {
       "sku": "PM21",
@@ -1103,7 +1268,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 68300
+      "rrp_rub": 68300,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/optima-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/PM21.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 42
     },
     {
       "sku": "PM24",
@@ -1129,7 +1298,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 74200
+      "rrp_rub": 74200,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/optima-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/PM24.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 43
     },
     {
       "sku": "PM27",
@@ -1155,7 +1328,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 76400
+      "rrp_rub": 76400,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/optima-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/PM27.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 44
     },
     {
       "sku": "PM36",
@@ -1181,7 +1358,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 88300
+      "rrp_rub": 88300,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/optima-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/PM36.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 45
     },
     {
       "sku": "PM45",
@@ -1207,7 +1388,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 100900
+      "rrp_rub": 100900,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/optima-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/PM45.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 46
     },
     {
       "sku": "PM54",
@@ -1233,7 +1418,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 108900
+      "rrp_rub": 108900,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/optima-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/PM54.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 47
     },
     {
       "sku": "PM68",
@@ -1259,7 +1448,11 @@
         "hydraulics",
         "external_equipment"
       ],
-      "rrp_rub": 114900
+      "rrp_rub": 114900,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/optima-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/PM68.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 48
     },
     {
       "sku": "N03MK",
@@ -1293,7 +1486,11 @@
         580
       ],
       "weight_kg": 25,
-      "max_operating_pressure_bar": 3
+      "max_operating_pressure_bar": 3,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/one-mk-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/N03MK.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 49
     },
     {
       "sku": "N04MK",
@@ -1327,7 +1524,11 @@
         580
       ],
       "weight_kg": 25,
-      "max_operating_pressure_bar": 3
+      "max_operating_pressure_bar": 3,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/one-mk-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/N04MK.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 50
     },
     {
       "sku": "N05MK",
@@ -1361,7 +1562,11 @@
         580
       ],
       "weight_kg": 25,
-      "max_operating_pressure_bar": 3
+      "max_operating_pressure_bar": 3,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/one-mk-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/N05MK.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 51
     },
     {
       "sku": "N06MK",
@@ -1395,7 +1600,11 @@
         580
       ],
       "weight_kg": 25,
-      "max_operating_pressure_bar": 3
+      "max_operating_pressure_bar": 3,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/one-mk-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/N06MK.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 52
     },
     {
       "sku": "N07MK",
@@ -1429,7 +1638,11 @@
         580
       ],
       "weight_kg": 25,
-      "max_operating_pressure_bar": 3
+      "max_operating_pressure_bar": 3,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/one-mk-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/N07MK.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 53
     },
     {
       "sku": "N09MK",
@@ -1463,7 +1676,11 @@
         580
       ],
       "weight_kg": 25,
-      "max_operating_pressure_bar": 3
+      "max_operating_pressure_bar": 3,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/one-mk-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/N09MK.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 54
     },
     {
       "sku": "N12MK",
@@ -1497,7 +1714,11 @@
         580
       ],
       "weight_kg": 25,
-      "max_operating_pressure_bar": 3
+      "max_operating_pressure_bar": 3,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/one-mk-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/N12MK.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 55
     },
     {
       "sku": "N15MK",
@@ -1531,7 +1752,11 @@
         580
       ],
       "weight_kg": 25,
-      "max_operating_pressure_bar": 3
+      "max_operating_pressure_bar": 3,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/one-mk-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/N15MK.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 56
     },
     {
       "sku": "N18MK",
@@ -1565,7 +1790,11 @@
         580
       ],
       "weight_kg": 25,
-      "max_operating_pressure_bar": 3
+      "max_operating_pressure_bar": 3,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/one-mk-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/N18MK.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 57
     },
     {
       "sku": "N21MK",
@@ -1602,7 +1831,16 @@
       ],
       "weight_kg": 25,
       "max_operating_pressure_bar": 3,
-      "reference_sku": "N18MK"
+      "reference_sku": "N18MK",
+      "heating_elements_kw": [
+        7,
+        7,
+        7
+      ],
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/one-mk-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/N21MK.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-mk-21-24.pdf",
+      "wiring_pdf_page": 1
     },
     {
       "sku": "N24MK",
@@ -1639,7 +1877,16 @@
       ],
       "weight_kg": 25,
       "max_operating_pressure_bar": 3,
-      "reference_sku": "N18MK"
+      "reference_sku": "N18MK",
+      "heating_elements_kw": [
+        8,
+        8,
+        8
+      ],
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/one-mk-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/N24MK.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-mk-21-24.pdf",
+      "wiring_pdf_page": 2
     },
     {
       "sku": "CF03MK",
@@ -1675,7 +1922,11 @@
         580
       ],
       "weight_kg": 30,
-      "max_operating_pressure_bar": 3
+      "max_operating_pressure_bar": 3,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/comfort-mk-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/CF03MK.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 58
     },
     {
       "sku": "CF04MK",
@@ -1711,7 +1962,11 @@
         580
       ],
       "weight_kg": 30,
-      "max_operating_pressure_bar": 3
+      "max_operating_pressure_bar": 3,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/comfort-mk-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/CF04MK.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 59
     },
     {
       "sku": "CF05MK",
@@ -1747,7 +2002,11 @@
         580
       ],
       "weight_kg": 30,
-      "max_operating_pressure_bar": 3
+      "max_operating_pressure_bar": 3,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/comfort-mk-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/CF05MK.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 60
     },
     {
       "sku": "CF06MK",
@@ -1783,7 +2042,11 @@
         580
       ],
       "weight_kg": 30,
-      "max_operating_pressure_bar": 3
+      "max_operating_pressure_bar": 3,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/comfort-mk-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/CF06MK.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 61
     },
     {
       "sku": "CF07MK",
@@ -1819,7 +2082,11 @@
         580
       ],
       "weight_kg": 30,
-      "max_operating_pressure_bar": 3
+      "max_operating_pressure_bar": 3,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/comfort-mk-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/CF07MK.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 62
     },
     {
       "sku": "CF09MK",
@@ -1855,7 +2122,11 @@
         580
       ],
       "weight_kg": 30,
-      "max_operating_pressure_bar": 3
+      "max_operating_pressure_bar": 3,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/comfort-mk-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/CF09MK.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 63
     },
     {
       "sku": "CF12MK",
@@ -1891,7 +2162,11 @@
         580
       ],
       "weight_kg": 30,
-      "max_operating_pressure_bar": 3
+      "max_operating_pressure_bar": 3,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/comfort-mk-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/CF12MK.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 64
     },
     {
       "sku": "CF15MK",
@@ -1927,7 +2202,11 @@
         580
       ],
       "weight_kg": 30,
-      "max_operating_pressure_bar": 3
+      "max_operating_pressure_bar": 3,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/comfort-mk-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/CF15MK.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 65
     },
     {
       "sku": "CF18MK",
@@ -1963,7 +2242,11 @@
         580
       ],
       "weight_kg": 30,
-      "max_operating_pressure_bar": 3
+      "max_operating_pressure_bar": 3,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/comfort-mk-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/CF18MK.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 66
     },
     {
       "sku": "CF21MK",
@@ -1999,7 +2282,16 @@
       ],
       "weight_kg": 30,
       "max_operating_pressure_bar": 3,
-      "reference_sku": "CF18MK"
+      "reference_sku": "CF18MK",
+      "heating_elements_kw": [
+        7,
+        7,
+        7
+      ],
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/comfort-mk-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/CF21MK.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-mk-21-24.pdf",
+      "wiring_pdf_page": 3
     },
     {
       "sku": "CF24MK",
@@ -2035,7 +2327,16 @@
       ],
       "weight_kg": 30,
       "max_operating_pressure_bar": 3,
-      "reference_sku": "CF18MK"
+      "reference_sku": "CF18MK",
+      "heating_elements_kw": [
+        8,
+        8,
+        8
+      ],
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/comfort-mk-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/CF24MK.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-mk-21-24.pdf",
+      "wiring_pdf_page": 4
     },
     {
       "sku": "PM03MK",
@@ -2069,7 +2370,11 @@
         580
       ],
       "weight_kg": 30,
-      "max_operating_pressure_bar": 3
+      "max_operating_pressure_bar": 3,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/optima-mk-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/PM03MK.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 67
     },
     {
       "sku": "PM04MK",
@@ -2103,7 +2408,11 @@
         580
       ],
       "weight_kg": 30,
-      "max_operating_pressure_bar": 3
+      "max_operating_pressure_bar": 3,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/optima-mk-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/PM04MK.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 68
     },
     {
       "sku": "PM05MK",
@@ -2137,7 +2446,11 @@
         580
       ],
       "weight_kg": 30,
-      "max_operating_pressure_bar": 3
+      "max_operating_pressure_bar": 3,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/optima-mk-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/PM05MK.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 69
     },
     {
       "sku": "PM06MK",
@@ -2171,7 +2484,11 @@
         580
       ],
       "weight_kg": 30,
-      "max_operating_pressure_bar": 3
+      "max_operating_pressure_bar": 3,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/optima-mk-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/PM06MK.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 70
     },
     {
       "sku": "PM07MK",
@@ -2205,7 +2522,11 @@
         580
       ],
       "weight_kg": 30,
-      "max_operating_pressure_bar": 3
+      "max_operating_pressure_bar": 3,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/optima-mk-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/PM07MK.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 71
     },
     {
       "sku": "PM09MK",
@@ -2239,7 +2560,11 @@
         580
       ],
       "weight_kg": 30,
-      "max_operating_pressure_bar": 3
+      "max_operating_pressure_bar": 3,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/optima-mk-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/PM09MK.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 72
     },
     {
       "sku": "PM12MK",
@@ -2273,7 +2598,11 @@
         580
       ],
       "weight_kg": 30,
-      "max_operating_pressure_bar": 3
+      "max_operating_pressure_bar": 3,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/optima-mk-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/PM12MK.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 73
     },
     {
       "sku": "PM15MK",
@@ -2307,7 +2636,11 @@
         580
       ],
       "weight_kg": 30,
-      "max_operating_pressure_bar": 3
+      "max_operating_pressure_bar": 3,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/optima-mk-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/PM15MK.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 74
     },
     {
       "sku": "PM18MK",
@@ -2341,7 +2674,11 @@
         580
       ],
       "weight_kg": 30,
-      "max_operating_pressure_bar": 3
+      "max_operating_pressure_bar": 3,
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/optima-mk-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/PM18MK.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-89-r6.pdf",
+      "wiring_pdf_page": 75
     },
     {
       "sku": "PM21MK",
@@ -2378,7 +2715,16 @@
       ],
       "weight_kg": 30,
       "max_operating_pressure_bar": 3,
-      "reference_sku": "PM18MK"
+      "reference_sku": "PM18MK",
+      "heating_elements_kw": [
+        7,
+        7,
+        7
+      ],
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/optima-mk-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/PM21MK.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-mk-21-24.pdf",
+      "wiring_pdf_page": 5
     },
     {
       "sku": "PM24MK",
@@ -2415,7 +2761,18 @@
       ],
       "weight_kg": 30,
       "max_operating_pressure_bar": 3,
-      "reference_sku": "PM18MK"
+      "reference_sku": "PM18MK",
+      "heating_elements_kw": [
+        8,
+        8,
+        8
+      ],
+      "render_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/renders/optima-mk-front.jpg",
+      "wiring_diagram_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/PM24MK.webp",
+      "wiring_pdf_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/wiring/intois-mk-21-24.pdf",
+      "wiring_pdf_page": 6
     }
-  ]
+  ],
+  "media_index_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/media.json",
+  "media_terms_url": "https://github.com/intois-russia/electric-boilers/blob/v0.3.0/MEDIA-TERMS.md"
 }
