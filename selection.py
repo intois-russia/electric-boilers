@@ -20,7 +20,7 @@ def shortlist(required_kw, supply_v, max_boiler_kw, variant="any", features=()):
         raise ValueError("Неизвестная функция.")
     matches = [
         m for m in CATALOG["models"]
-        if m["supply_v"] == supply_v
+        if m.get("selection") != "manual_only" and m["supply_v"] == supply_v
         and (variant == "any" or m["variant"] == variant)
         and required_kw <= m["model_power_kw"] <= max_boiler_kw
         and all(m[key] is True for key in requested)
@@ -29,7 +29,7 @@ def shortlist(required_kw, supply_v, max_boiler_kw, variant="any", features=()):
     return {
         "status": "preliminary" if matches else "no_match",
         "catalog_version": CATALOG["version"],
-        "note": CATALOG["purpose"] if matches else "Нет одиночной модели с заданными параметрами. Проверьте проектные ограничения.",
+        "note": CATALOG["purpose"] if matches else "Нет подтверждённой модели для автоматического подбора. Проверьте ограничения и модели ручного подбора в каталоге.",
         "models": [m for m in matches if m["model_power_kw"] == rating],
     }
 

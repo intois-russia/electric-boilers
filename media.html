@@ -32,7 +32,7 @@ footer{padding:18px 0}
 </head>
 <body>
 <main>
-<header><a href="https://intois.ru/" target="_blank" rel="noopener">INTOIS</a><span>95 моделей &nbsp; / &nbsp; 21 декабря 2026 &nbsp; / &nbsp; v0.3.0</span></header>
+<header><a href="https://intois.ru/" target="_blank" rel="noopener">INTOIS</a><span>85 действующих и 10 архивных схем &nbsp; / &nbsp; 24 декабря 2026</span></header>
 <h1>Электрические схемы и рендеры</h1>
 <div class="tools">
 <label>Поиск по артикулу или серии<input id="search" type="search" placeholder="Например, CF24MK" autocomplete="off"></label>
@@ -50,7 +50,7 @@ footer{padding:18px 0}
 </main>
 <script>
 const $ = id => document.getElementById(id)
-const catalog = customElements.get('intois-boiler').catalog
+const catalog = customElements.get('intois-boiler').catalog.map(x => /(?:45|68)(?:KS)?$/.test(x.sku) ? {...x, label: x.label + ' (архив)'} : x)
 const query = $('search')
 const select = $('choose')
 const copy = $('copy')

@@ -1,6 +1,8 @@
 # Схемы и рендеры для проектов
 
-**[Скачать весь комплект](https://github.com/intois-russia/electric-boilers/archive/refs/tags/v0.3.0.zip)** · [Индекс JSON](media.json) · [95 отдельных PDF в ZIP](https://github.com/intois-russia/electric-boilers/releases/download/v0.3.0/intois-wiring-A3-v0.3.0.zip) · [Условия использования](MEDIA-TERMS.md)
+**[Скачать весь комплект](https://github.com/intois-russia/electric-boilers/archive/refs/heads/main.zip)** · [Индекс JSON](media.json) · [95 отдельных PDF в ZIP](https://github.com/intois-russia/electric-boilers/releases/download/v0.3.0/intois-wiring-A3-v0.3.0.zip) · [Условия использования](MEDIA-TERMS.md)
+
+Галерея содержит 85 актуальных и 10 архивных схем. Сверяйте доступные к заказу артикулы по [розничному прайсу](prices.csv). Для моделей 42, 48, 63 и 72 кВт схемы пока не опубликованы.
 
 В распакованном архиве откройте [media.html](media.html) и введите артикул. Нажмите миниатюру для смены ракурса, схему для увеличения или ссылку PDF для печати. Если просмотрщик открывает сборник с первой страницы, перейдите к указанному номеру листа.
 
@@ -31,10 +33,10 @@
 
 ## Выбрать материал по артикулу
 
-Ключом в [media.json](media.json) служит точный артикул `sku` из [boilers.json](boilers.json) или [cascades.csv](cascades.csv). Для всех 95 артикулов доступны прямые ссылки в полях `render_url`, `wiring_diagram_url`, `wiring_pdf_url` и номер страницы `wiring_pdf_page`.
+Ключом в [media.json](media.json) служит точный артикул `sku` из [boilers.json](boilers.json) или [cascades.csv](cascades.csv). Для 85 действующих моделей со схемами доступны ссылки в полях `render_url`, `wiring_diagram_url`, `wiring_pdf_url` и номер страницы `wiring_pdf_page`.
 
 ```js
-const url = 'https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/media.json'
+const url = 'https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/heads/main/media.json'
 const response = await fetch(url)
 if (!response.ok) throw new Error('Каталог недоступен')
 const index = await response.json()

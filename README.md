@@ -1,6 +1,16 @@
 # Электрокотлы ИНТОИС • Intois electric boilers
 
-Каталог для проектировщиков и разработчиков. Версия 0.3.0 от 21 декабря 2026 г. В предварительном подборе участвуют 48 настенных электрокотлов и 33 миникотельные. Ещё 14 каскадных моделей приведены отдельно. Цены указаны в рублях на дату среза. Наличие и срок поставки уточняйте у производителя.
+Каталог для проектировщиков и разработчиков. Версия 0.4.0 от 24 декабря 2026 г. В каталоге 54 стандартных электрокотла, 33 миникотельные и 18 каскадных моделей. Цены указаны в рублях на дату среза. Наличие и срок поставки уточняйте у производителя.
+
+## [Розничный прайс ИНТОИС на 24 декабря 2026 года](prices.csv)
+
+В прайсе 105 котлов и миникотельных, GSM-модуль GSM99 и датчик ST9. В обычных и каскадных сериях появились мощности 42, 48, 63 и 72 кВт. Для них требуется ручной подбор до подтверждения технических данных. Модели 45 и 68 кВт и исполнения N с насосом исключены из действующего ассортимента.
+
+| Серия, 54 кВт | Стандартная модель | Каскадная модель |
+| --- | ---: | ---: |
+| One | 89 900 ₽ | 92 900 ₽ |
+| Comfort | 99 900 ₽ | — |
+| Optima | 109 900 ₽ | 112 900 ₽ |
 
 **[Новые миникотельные One MK, Comfort MK и Optima MK на 21 и 24 кВт](news/mini-boilers-21-24.md)**
 
@@ -14,9 +24,9 @@
 
 [Галерея и примеры встраивания](MEDIA.md) · [Модели по артикулу](media.json) · [Условия использования](MEDIA-TERMS.md)
 
-У всех 95 артикулов есть электрическая схема WebP, номер страницы PDF формата A3 и галерея серии. В комплекте 50 разных изображений оборудования. Для новых МК 21 и 24 кВт выпущено отдельное [дополнение на шесть листов](wiring/intois-mk-21-24.pdf).
+Для 85 действующих артикулов доступны электрические схемы WebP и листы PDF формата A3. Схемы десяти прежних моделей сохранены в архиве для владельцев оборудования. В комплекте 50 разных изображений оборудования. Для новых МК 21 и 24 кВт выпущено отдельное [дополнение на шесть листов](wiring/intois-mk-21-24.pdf).
 
-[Скачайте архив проекта](https://github.com/intois-russia/electric-boilers/archive/refs/tags/v0.3.0.zip), распакуйте и откройте `media.html`. Галерея работает локально. Компонент `<intois-boiler sku="CF24MK"></intois-boiler>` можно встроить в свою страницу.
+[Скачайте текущий каталог и схемы](https://github.com/intois-russia/electric-boilers/archive/refs/heads/main.zip), распакуйте и откройте `media.html`. Галерея работает локально. Компонент `<intois-boiler sku="CF24MK"></intois-boiler>` можно встроить в свою страницу.
 
 [![Пример схемы для Comfort MK 24 кВт](wiring/CF24MK.webp)](wiring/intois-mk-21-24.pdf)
 
@@ -52,11 +62,11 @@ python -m unittest -v
 ## Данные
 
 - [Каталог JSON](boilers.json) содержит массив `models`. Ключ для сопоставления с заказом — заводской `sku`. Значение `null` означает, что достоверного числа в текущей версии нет. Подстановка нуля или характеристики другой серии недопустима.
-- [Каскадные исполнения](cascades.csv) включают 14 артикулов для ручного проектирования. Мощность относится к указанной модели. Состав, резервирование и суммарная мощность установки требуют отдельного расчёта.
+- [Каскадные исполнения](cascades.csv) включают 18 артикулов для ручного проектирования. Мощность относится к указанной модели. Состав, резервирование и суммарная мощность установки требуют отдельного расчёта.
 - [Правила чтения и первичные источники](DATA.md) поясняют поля и ограничения.
 
 ## English
 
 Find an image, electrical diagram or A3 sheet by SKU in [media.json](media.json). For integration, see [the examples](MEDIA.md) and [media terms](MEDIA-TERMS.md).
 
-The [JSON catalogue](boilers.json) covers 81 individual Intois electric boiler variants, including the 21 and 24 kW MK models. Retail prices are in RUB as of the catalogue date. Use the manufacturer SKU to identify a product. The example above selects the smallest eligible nameplate rating and returns all ties. Supply voltage is specified for the boiler circuit. Missing values are unknown. Cascade components are listed separately for manual design. This tool performs preliminary filtering only. Verify each product revision, electrical limits and hydronic sizing with the manufacturer and a qualified designer before specifying equipment.
+The [JSON catalogue](boilers.json) covers 87 individual Intois electric boiler variants, including the 21 and 24 kW MK models. The [retail price list](prices.csv) is in RUB. The 42, 48, 63 and 72 kW variants require manual selection pending technical verification. Use the manufacturer SKU to identify a product. The example above selects the smallest eligible nameplate rating and returns all ties. Supply voltage is specified for the boiler circuit. Missing values are unknown. Cascade components are listed separately for manual design. This tool performs preliminary filtering only. Verify each product revision, electrical limits and hydronic sizing with the manufacturer and a qualified designer before specifying equipment.

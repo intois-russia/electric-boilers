@@ -11,27 +11,49 @@ def choose(*args):
 class SelectionTests(unittest.TestCase):
     def test_inventory(self):
         items = CATALOG["models"]
-        self.assertEqual(len(items), 81)
-        self.assertEqual(len({m["sku"] for m in items}), 81)
+        self.assertEqual(len(items), 87)
+        self.assertEqual(len({m["sku"] for m in items}), 87)
         for series in ("One", "Comfort", "Optima"):
             for variant in ("standard", "MK"):
                 powers = [3, 4, 5, 6, 7.5, 9, 12, 15, 18, 21, 24]
                 if variant == "standard":
-                    powers += [27, 36, 45, 54, 68]
+                    powers += [27, 36, 42, 48, 54, 63, 72]
                 self.assertEqual(sorted(m["model_power_kw"] for m in items
                                         if m["series"] == series and m["variant"] == variant), powers)
 
     def test_every_model_selectable_at_rating(self):
         for m in CATALOG["models"]:
             kw = m["model_power_kw"]
+            if kw in (42, 48, 63, 72):
+                self.assertEqual(m["selection"], "manual_only")
+                self.assertIsNone(m["supply_v"])
+                self.assertEqual(choose(kw, 380, kw), [])
+                continue
             self.assertIn(m["sku"], choose(kw, m["supply_v"], kw, m["variant"]))
 
     def test_cascades_separate(self):
         with Path(__file__).with_name("cascades.csv").open(encoding="utf-8", newline="") as f:
             items = list(csv.DictReader(f))
-        self.assertEqual(len(set(x["sku"] for x in items)), 14)
+        self.assertEqual(len(set(x["sku"] for x in items)), 18)
         self.assertTrue(all(x["selection"] == "manual_only" for x in items))
         self.assertFalse(set(x["sku"] for x in items) & {m["sku"] for m in CATALOG["models"]})
+
+    def test_retail_list(self):
+        def read_rows(name):
+            with Path(__file__).with_name(name).open(encoding="utf-8", newline="") as src:
+                return list(csv.DictReader(src))
+
+        prices = read_rows("prices.csv")
+        self.assertEqual(len(prices), 107)
+        amounts = {row["sku"]: int(row["rrp_rub"]) for row in prices}
+        self.assertEqual(len(amounts), len(prices))
+        self.assertEqual(amounts.pop("ST9"), 1500)
+        self.assertEqual(amounts.pop("GSM99"), 15900)
+        products = CATALOG["models"] + read_rows("cascades.csv")
+        self.assertEqual(amounts, {m["sku"]: int(m["rrp_rub"]) for m in products})
+        self.assertTrue(all(int(m["model_power_kw"]) not in (45, 68) for m in products))
+        self.assertEqual([amounts[x + "54"] for x in ["N", "CF", "PM"]], [89900, 99900, 109900])
+        self.assertEqual([amounts[x + "54KS"] for x in ["N", "PM"]], [92900, 112900])
 
     def test_controls(self):
         self.assertEqual(choose(8, 380, 12, "MK", ["dhw_valve_control"]), ["CF09MK", "PM09MK"])

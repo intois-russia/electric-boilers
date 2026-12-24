@@ -1,6 +1,6 @@
 {
-  "version": "0.3.0",
-  "as_of": "2026-12-21",
+  "version": "0.4.0",
+  "as_of": "2026-12-24",
   "manufacturer": "ИНТОИС",
   "base_url": "https://raw.githubusercontent.com/intois-russia/electric-boilers/refs/tags/v0.3.0/",
   "source": "https://github.com/intois-russia/electric-boilers",
@@ -598,18 +598,6 @@
       "diagram_width": 2143,
       "diagram_height": 1516
     },
-    "N45": {
-      "gallery": "one",
-      "front": "renders/one-front.jpg",
-      "product_url": "https://intois.ru/product/intois-one-3-68-kvt/",
-      "label": "INTOIS ONE · 45 кВт",
-      "diagram": "wiring/N45.webp",
-      "pdf": "wiring/intois-89-r6.pdf",
-      "page": 14,
-      "edition": "2026-10-15",
-      "diagram_width": 2143,
-      "diagram_height": 1516
-    },
     "N54": {
       "gallery": "one",
       "front": "renders/one-front.jpg",
@@ -618,18 +606,6 @@
       "diagram": "wiring/N54.webp",
       "pdf": "wiring/intois-89-r6.pdf",
       "page": 15,
-      "edition": "2026-10-15",
-      "diagram_width": 2143,
-      "diagram_height": 1516
-    },
-    "N68": {
-      "gallery": "one",
-      "front": "renders/one-front.jpg",
-      "product_url": "https://intois.ru/product/intois-one-3-68-kvt/",
-      "label": "INTOIS ONE · 68 кВт",
-      "diagram": "wiring/N68.webp",
-      "pdf": "wiring/intois-89-r6.pdf",
-      "page": 16,
       "edition": "2026-10-15",
       "diagram_width": 2143,
       "diagram_height": 1516
@@ -790,18 +766,6 @@
       "diagram_width": 2143,
       "diagram_height": 1516
     },
-    "CF45": {
-      "gallery": "comfort",
-      "front": "renders/comfort-front.png",
-      "product_url": "https://intois.ru/product/intois-komfort-3-68-kvt/",
-      "label": "INTOIS COMFORT · 45 кВт",
-      "diagram": "wiring/CF45.webp",
-      "pdf": "wiring/intois-89-r6.pdf",
-      "page": 30,
-      "edition": "2026-10-15",
-      "diagram_width": 2143,
-      "diagram_height": 1516
-    },
     "CF54": {
       "gallery": "comfort",
       "front": "renders/comfort-front.png",
@@ -810,18 +774,6 @@
       "diagram": "wiring/CF54.webp",
       "pdf": "wiring/intois-89-r6.pdf",
       "page": 31,
-      "edition": "2026-10-15",
-      "diagram_width": 2143,
-      "diagram_height": 1516
-    },
-    "CF68": {
-      "gallery": "comfort",
-      "front": "renders/comfort-front.png",
-      "product_url": "https://intois.ru/product/intois-komfort-3-68-kvt/",
-      "label": "INTOIS COMFORT · 68 кВт",
-      "diagram": "wiring/CF68.webp",
-      "pdf": "wiring/intois-89-r6.pdf",
-      "page": 32,
       "edition": "2026-10-15",
       "diagram_width": 2143,
       "diagram_height": 1516
@@ -982,18 +934,6 @@
       "diagram_width": 2143,
       "diagram_height": 1516
     },
-    "PM45": {
-      "gallery": "optima",
-      "front": "renders/optima-front.jpg",
-      "product_url": "https://intois.ru/product/intois-optima-3-68-kvt/",
-      "label": "INTOIS OPTIMA · 45 кВт",
-      "diagram": "wiring/PM45.webp",
-      "pdf": "wiring/intois-89-r6.pdf",
-      "page": 46,
-      "edition": "2026-10-15",
-      "diagram_width": 2143,
-      "diagram_height": 1516
-    },
     "PM54": {
       "gallery": "optima",
       "front": "renders/optima-front.jpg",
@@ -1002,18 +942,6 @@
       "diagram": "wiring/PM54.webp",
       "pdf": "wiring/intois-89-r6.pdf",
       "page": 47,
-      "edition": "2026-10-15",
-      "diagram_width": 2143,
-      "diagram_height": 1516
-    },
-    "PM68": {
-      "gallery": "optima",
-      "front": "renders/optima-front.jpg",
-      "product_url": "https://intois.ru/product/intois-optima-3-68-kvt/",
-      "label": "INTOIS OPTIMA · 68 кВт",
-      "diagram": "wiring/PM68.webp",
-      "pdf": "wiring/intois-89-r6.pdf",
-      "page": 48,
       "edition": "2026-10-15",
       "diagram_width": 2143,
       "diagram_height": 1516
@@ -1492,18 +1420,6 @@
       "diagram_width": 2143,
       "diagram_height": 1516
     },
-    "N45KS": {
-      "gallery": "one-cascade",
-      "front": "renders/one-cascade-front.jpg",
-      "product_url": "https://intois.ru/product/intois-one-kaskad-24-68-kvt/",
-      "label": "INTOIS ONE Каскад · 45 кВт",
-      "diagram": "wiring/N45KS.webp",
-      "pdf": "wiring/intois-89-r6.pdf",
-      "page": 80,
-      "edition": "2026-10-15",
-      "diagram_width": 2143,
-      "diagram_height": 1516
-    },
     "N54KS": {
       "gallery": "one-cascade",
       "front": "renders/one-cascade-front.jpg",
@@ -1512,18 +1428,6 @@
       "diagram": "wiring/N54KS.webp",
       "pdf": "wiring/intois-89-r6.pdf",
       "page": 81,
-      "edition": "2026-10-15",
-      "diagram_width": 2143,
-      "diagram_height": 1516
-    },
-    "N68KS": {
-      "gallery": "one-cascade",
-      "front": "renders/one-cascade-front.jpg",
-      "product_url": "https://intois.ru/product/intois-one-kaskad-24-68-kvt/",
-      "label": "INTOIS ONE Каскад · 68 кВт",
-      "diagram": "wiring/N68KS.webp",
-      "pdf": "wiring/intois-89-r6.pdf",
-      "page": 82,
       "edition": "2026-10-15",
       "diagram_width": 2143,
       "diagram_height": 1516
@@ -1576,6 +1480,105 @@
       "diagram_width": 2143,
       "diagram_height": 1516
     },
+    "PM54KS": {
+      "gallery": "optima-cascade",
+      "front": "renders/optima-cascade-front.jpg",
+      "product_url": "https://intois.ru/product/intois-optima-kaskad-24-68-kvt/",
+      "label": "INTOIS OPTIMA Каскад · 54 кВт",
+      "diagram": "wiring/PM54KS.webp",
+      "pdf": "wiring/intois-89-r6.pdf",
+      "page": 88,
+      "edition": "2026-10-15",
+      "diagram_width": 2143,
+      "diagram_height": 1516
+    }
+  },
+  "asset_version": "0.3.0",
+  "archive": {
+    "CF45": {
+      "gallery": "comfort",
+      "front": "renders/comfort-front.png",
+      "product_url": "https://intois.ru/product/intois-komfort-3-68-kvt/",
+      "label": "INTOIS COMFORT · 45 кВт",
+      "diagram": "wiring/CF45.webp",
+      "pdf": "wiring/intois-89-r6.pdf",
+      "page": 30,
+      "edition": "2026-10-15",
+      "diagram_width": 2143,
+      "diagram_height": 1516
+    },
+    "CF68": {
+      "gallery": "comfort",
+      "front": "renders/comfort-front.png",
+      "product_url": "https://intois.ru/product/intois-komfort-3-68-kvt/",
+      "label": "INTOIS COMFORT · 68 кВт",
+      "diagram": "wiring/CF68.webp",
+      "pdf": "wiring/intois-89-r6.pdf",
+      "page": 32,
+      "edition": "2026-10-15",
+      "diagram_width": 2143,
+      "diagram_height": 1516
+    },
+    "N45": {
+      "gallery": "one",
+      "front": "renders/one-front.jpg",
+      "product_url": "https://intois.ru/product/intois-one-3-68-kvt/",
+      "label": "INTOIS ONE · 45 кВт",
+      "diagram": "wiring/N45.webp",
+      "pdf": "wiring/intois-89-r6.pdf",
+      "page": 14,
+      "edition": "2026-10-15",
+      "diagram_width": 2143,
+      "diagram_height": 1516
+    },
+    "N45KS": {
+      "gallery": "one-cascade",
+      "front": "renders/one-cascade-front.jpg",
+      "product_url": "https://intois.ru/product/intois-one-kaskad-24-68-kvt/",
+      "label": "INTOIS ONE Каскад · 45 кВт",
+      "diagram": "wiring/N45KS.webp",
+      "pdf": "wiring/intois-89-r6.pdf",
+      "page": 80,
+      "edition": "2026-10-15",
+      "diagram_width": 2143,
+      "diagram_height": 1516
+    },
+    "N68": {
+      "gallery": "one",
+      "front": "renders/one-front.jpg",
+      "product_url": "https://intois.ru/product/intois-one-3-68-kvt/",
+      "label": "INTOIS ONE · 68 кВт",
+      "diagram": "wiring/N68.webp",
+      "pdf": "wiring/intois-89-r6.pdf",
+      "page": 16,
+      "edition": "2026-10-15",
+      "diagram_width": 2143,
+      "diagram_height": 1516
+    },
+    "N68KS": {
+      "gallery": "one-cascade",
+      "front": "renders/one-cascade-front.jpg",
+      "product_url": "https://intois.ru/product/intois-one-kaskad-24-68-kvt/",
+      "label": "INTOIS ONE Каскад · 68 кВт",
+      "diagram": "wiring/N68KS.webp",
+      "pdf": "wiring/intois-89-r6.pdf",
+      "page": 82,
+      "edition": "2026-10-15",
+      "diagram_width": 2143,
+      "diagram_height": 1516
+    },
+    "PM45": {
+      "gallery": "optima",
+      "front": "renders/optima-front.jpg",
+      "product_url": "https://intois.ru/product/intois-optima-3-68-kvt/",
+      "label": "INTOIS OPTIMA · 45 кВт",
+      "diagram": "wiring/PM45.webp",
+      "pdf": "wiring/intois-89-r6.pdf",
+      "page": 46,
+      "edition": "2026-10-15",
+      "diagram_width": 2143,
+      "diagram_height": 1516
+    },
     "PM45KS": {
       "gallery": "optima-cascade",
       "front": "renders/optima-cascade-front.jpg",
@@ -1588,14 +1591,14 @@
       "diagram_width": 2143,
       "diagram_height": 1516
     },
-    "PM54KS": {
-      "gallery": "optima-cascade",
-      "front": "renders/optima-cascade-front.jpg",
-      "product_url": "https://intois.ru/product/intois-optima-kaskad-24-68-kvt/",
-      "label": "INTOIS OPTIMA Каскад · 54 кВт",
-      "diagram": "wiring/PM54KS.webp",
+    "PM68": {
+      "gallery": "optima",
+      "front": "renders/optima-front.jpg",
+      "product_url": "https://intois.ru/product/intois-optima-3-68-kvt/",
+      "label": "INTOIS OPTIMA · 68 кВт",
+      "diagram": "wiring/PM68.webp",
       "pdf": "wiring/intois-89-r6.pdf",
-      "page": 88,
+      "page": 48,
       "edition": "2026-10-15",
       "diagram_width": 2143,
       "diagram_height": 1516

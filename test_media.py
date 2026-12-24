@@ -15,11 +15,20 @@ class MediaTests(unittest.TestCase):
     def test_sku_mapping(self):
         items = MEDIA["models"]
         self.assertEqual(MEDIA["version"], CATALOG["version"])
-        self.assertEqual(len(items), 95)
-        self.assertEqual(set(items), {m["sku"] for m in ITEMS})
-        self.assertEqual(MEDIA["base_url"].split("/")[-2], "v" + MEDIA["version"])
+        self.assertEqual(len(items), 85)
+        self.assertEqual(len(MEDIA["archive"]), 10)
+        self.assertFalse(set(MEDIA["archive"]) & {m["sku"] for m in ITEMS})
+        pending = {m["sku"] for m in ITEMS if int(m["model_power_kw"]) in (42, 48, 63, 72)}
+        self.assertEqual(len(pending), 20)
+        self.assertEqual(set(items), {m["sku"] for m in ITEMS} - pending)
+        self.assertEqual(MEDIA["base_url"].split("/")[-2], "v" + MEDIA["asset_version"])
         for row in ITEMS:
             sku = row["sku"]
+            if sku in pending:
+                self.assertTrue(row["render_url"])
+                for key in ("wiring_diagram_url", "wiring_pdf_url", "wiring_pdf_page"):
+                    self.assertFalse(row[key])
+                continue
             item = items[sku]
             with self.subTest(sku=sku):
                 suffix = "-mk" if sku.endswith("MK") else "-cascade" if sku.endswith("KS") else ""
@@ -36,7 +45,7 @@ class MediaTests(unittest.TestCase):
     def test_a3_sheets(self):
         edition = "wiring/intois-89-r6.pdf"
         addendum = "wiring/intois-mk-21-24.pdf"
-        mapped = {(m["pdf"], m["page"]) for m in MEDIA["models"].values()}
+        mapped = {(m["pdf"], m["page"]) for m in {**MEDIA["models"], **MEDIA["archive"]}.values()}
         expected = {(file, n) for file, count in [(edition, 89), (addendum, 6)]
                     for n in range(1, count + 1)}
         self.assertEqual(mapped, expected)
@@ -69,7 +78,7 @@ class MediaTests(unittest.TestCase):
     def test_component_index(self):
         script = (ROOT / "intois-boiler.js").read_text(encoding="utf-8")
         index, _ = json.JSONDecoder().raw_decode(script.split("const { models, galleries } = ", 1)[1])
-        self.assertEqual(set(index["models"]), set(MEDIA["models"]))
+        self.assertEqual(set(index["models"]), set(MEDIA["models"]) | set(MEDIA["archive"]))
         for sku, m in MEDIA["models"].items():
             self.assertEqual(index["models"][sku][:4], [m[k] for k in ("label", "gallery", "pdf", "page")])
         self.assertEqual(index["galleries"], {
